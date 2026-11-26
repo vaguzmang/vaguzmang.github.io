@@ -1,0 +1,43 @@
+﻿{
+    "courses":  [
+                    {
+                        "id":  "chatgpt",
+                        "name":  "ChatGPT aplicado al trabajo",
+                        "description":  "Aprende a dar instrucciones útiles, crear documentos, verificar respuestas y aplicar inteligencia artificial a tu trabajo.",
+                        "focus":  [
+                                      "Orientación para elegir contenidos",
+                                      "Aprender desde cero",
+                                      "Redactar y revisar documentos",
+                                      "Analizar y organizar información",
+                                      "Crear instrucciones reutilizables"
+                                  ],
+                        "rate":  150000
+                    },
+                    {
+                        "id":  "procesos",
+                        "name":  "Automatiza tu Trabajo con IA",
+                        "description":  "Aprende a organizar tareas, diseñar procedimientos claros y mejorar procesos repetitivos con ayuda de IA.",
+                        "focus":  [
+                                      "Orientación para elegir contenidos",
+                                      "Identificar tareas repetitivas",
+                                      "Diseñar procedimientos paso a paso",
+                                      "Mejorar flujos de trabajo",
+                                      "Crear plantillas reutilizables"
+                                  ],
+                        "rate":  150000
+                    }
+                ],
+    "project":  {
+                    "id":  "proyecto",
+                    "name":  "Mentoría personalizada para mi proyecto",
+                    "description":  "Trae una necesidad real y recibe acompañamiento individual para desarrollar una solución con inteligencia artificial.",
+                    "rate":  200000
+                },
+    "discounts":  {
+                      "1":  0,
+                      "2":  0.05,
+                      "4":  0.10,
+                      "8":  0.15
+                  },
+    "whatsapp":  "573172578495"
+}
